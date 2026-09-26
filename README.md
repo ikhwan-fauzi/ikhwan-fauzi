@@ -40,11 +40,7 @@ Building modern web applications, exploring AI, and turning ideas into useful pr
 
 ## 🎯 My Goal
 
-> Build useful technology, solve meaningful problems, and create products that can scale.
-
-I'm particularly interested in the intersection of:
-
-**Web Development × AI × Automation × Data × Business**
+**Web Development × Startup x Founder**
 
 ---
 
