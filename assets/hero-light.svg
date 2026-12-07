@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="846" height="300" viewBox="0 0 846 300" role="img" aria-label="ikhwan-fauzi — Solder Mask PCB Profile">
+  <title>ikhwan-fauzi — Solder Mask PCB</title>
+  <rect x="0.5" y="0.5" width="845" height="299" fill="#F5F5F2" stroke="#1C4F38" stroke-width="1.5"/>
+  <rect x="8.5" y="8.5" width="829" height="283" fill="none" stroke="#CBD6CF" stroke-width="0.9"/>
+  <path d="M 30 46 L 190 46 L 210 66 L 560 66 M 560 124 L 620 124 L 640 104 M 560 162 L 620 162 L 640 142" fill="none" stroke="#CBD6CF" stroke-width="1.2"/>
+  <g><circle cx="18" cy="18" r="5.5" fill="#B87D14"/><circle cx="18" cy="18" r="2.4" fill="#F5F5F2"/></g><g><circle cx="828" cy="18" r="5.5" fill="#B87D14"/><circle cx="828" cy="18" r="2.4" fill="#F5F5F2"/></g><g><circle cx="18" cy="282" r="5.5" fill="#B87D14"/><circle cx="18" cy="282" r="2.4" fill="#F5F5F2"/></g><g><circle cx="828" cy="282" r="5.5" fill="#B87D14"/><circle cx="828" cy="282" r="2.4" fill="#F5F5F2"/></g>
+  <text x="34" y="29" font-family='"JetBrains Mono", "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace' font-size="9.5" font-weight="700" fill="#B87D14">REV 2.6 // PCB-846 · ENIG GOLD · @IKHWAN-FAUZI</text>
+  <text x="812" y="29" text-anchor="end" font-family='"JetBrains Mono", "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace' font-size="9.5" fill="#67786E">github.com/ikhwan-fauzi</text>
+  <line x1="18" y1="38.5" x2="828" y2="38.5" stroke="#CBD6CF" stroke-width="0.9"/>
+
+  <text x="28" y="66" font-family='"JetBrains Mono", "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace' font-size="9.5" font-weight="700" fill="#1C6B4A">SILKSCREEN // M. IKHWAN FAUZI</text>
+  <text x="28" y="112" font-family='"JetBrains Mono", "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace' font-size="38" font-weight="800" fill="#16211B">IKHWAN-FAUZI</text>
+  <text x="28" y="140" font-family='"Inter Tight", -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans CJK SC", Arial, sans-serif' font-size="12.5" fill="#3D4F45">Full-Stack Web Developer</text>
+  <rect x="28" y="186" width="530" height="28" fill="#FFFFFF" stroke="#CBD6CF" stroke-width="1"/>
+  <text x="40" y="204" font-family='"JetBrains Mono", "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace' font-size="10.2" font-weight="700" fill="#16211B">BUS: <tspan fill="#B87D14">TypeScript · Python</tspan></text>
+
+  <!-- QFP-24 IC Package -->
+  <rect x="668" y="68" width="6" height="12" fill="#B87D14"/><rect x="668" y="172" width="6" height="12" fill="#B87D14"/><rect x="682" y="68" width="6" height="12" fill="#B87D14"/><rect x="682" y="172" width="6" height="12" fill="#B87D14"/><rect x="696" y="68" width="6" height="12" fill="#B87D14"/><rect x="696" y="172" width="6" height="12" fill="#B87D14"/><rect x="710" y="68" width="6" height="12" fill="#B87D14"/><rect x="710" y="172" width="6" height="12" fill="#B87D14"/><rect x="724" y="68" width="6" height="12" fill="#B87D14"/><rect x="724" y="172" width="6" height="12" fill="#B87D14"/><rect x="738" y="68" width="6" height="12" fill="#B87D14"/><rect x="738" y="172" width="6" height="12" fill="#B87D14"/><rect x="646" y="90" width="12" height="6" fill="#B87D14"/><rect x="752" y="90" width="12" height="6" fill="#B87D14"/><rect x="646" y="103" width="12" height="6" fill="#B87D14"/><rect x="752" y="103" width="12" height="6" fill="#B87D14"/><rect x="646" y="116" width="12" height="6" fill="#B87D14"/><rect x="752" y="116" width="12" height="6" fill="#B87D14"/><rect x="646" y="129" width="12" height="6" fill="#B87D14"/><rect x="752" y="129" width="12" height="6" fill="#B87D14"/><rect x="646" y="142" width="12" height="6" fill="#B87D14"/><rect x="752" y="142" width="12" height="6" fill="#B87D14"/><rect x="646" y="155" width="12" height="6" fill="#B87D14"/><rect x="752" y="155" width="12" height="6" fill="#B87D14"/>
+  <rect x="658" y="80" width="94" height="92" rx="2" fill="#FFFFFF" stroke="#1C4F38" stroke-width="1.5"/>
+  <circle cx="670" cy="92" r="3" fill="#B87D14"/>
+  <text x="705" y="118" text-anchor="middle" font-family='"JetBrains Mono", "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace' font-size="14" font-weight="800" fill="#16211B">U1</text>
+  <text x="705" y="138" text-anchor="middle" font-family='"JetBrains Mono", "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace' font-size="9.5" font-weight="700" fill="#B87D14">IF-SOC</text>
+  <text x="705" y="156" text-anchor="middle" font-family='"JetBrains Mono", "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace' font-size="8" fill="#67786E">VCC 3.3V</text>
+  <rect x="28" y="232" width="184" height="44" fill="#FFFFFF" stroke="#1C4F38" stroke-width="1"/>
+  <circle cx="40" cy="246" r="3" fill="#B87D14"/>
+  <text x="50" y="249" font-family='"JetBrains Mono", "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace' font-size="8.4" font-weight="700" fill="#67786E">PIN 01 · REPOS</text>
+  <text x="40" y="268" font-family='"JetBrains Mono", "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace' font-size="14.5" font-weight="800" fill="#16211B">5</text><rect x="226" y="232" width="184" height="44" fill="#FFFFFF" stroke="#1C4F38" stroke-width="1"/>
+  <circle cx="238" cy="246" r="3" fill="#B87D14"/>
+  <text x="248" y="249" font-family='"JetBrains Mono", "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace' font-size="8.4" font-weight="700" fill="#67786E">PIN 02 · STARS</text>
+  <text x="238" y="268" font-family='"JetBrains Mono", "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace' font-size="14.5" font-weight="800" fill="#16211B">0</text><rect x="424" y="232" width="184" height="44" fill="#FFFFFF" stroke="#1C4F38" stroke-width="1"/>
+  <circle cx="436" cy="246" r="3" fill="#B87D14"/>
+  <text x="446" y="249" font-family='"JetBrains Mono", "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace' font-size="8.4" font-weight="700" fill="#67786E">PIN 03 · FOLLOW</text>
+  <text x="436" y="268" font-family='"JetBrains Mono", "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace' font-size="14.5" font-weight="800" fill="#16211B">43</text><rect x="622" y="232" width="184" height="44" fill="#FFFFFF" stroke="#1C4F38" stroke-width="1"/>
+  <circle cx="634" cy="246" r="3" fill="#B87D14"/>
+  <text x="644" y="249" font-family='"JetBrains Mono", "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace' font-size="8.4" font-weight="700" fill="#67786E">PIN 04 · CORE</text>
+  <text x="634" y="268" font-family='"JetBrains Mono", "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace' font-size="14.5" font-weight="800" fill="#16211B">TypeScript</text>
+</svg>

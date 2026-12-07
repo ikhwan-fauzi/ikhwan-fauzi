@@ -1,65 +1,34 @@
- <p align="center">
-  <img src="https://i.pinimg.com/originals/26/67/e0/2667e0f188eafba8fc3a082d52137607.gif" width="40%" alt="welcome banner" style="border-radius: 15px;" />
-</p>
-
-<div align="center">
-
-# Hi 👋, I'm Ikhwan Fauzi
-
-### Full-Stack Web Developer • Builder • Problem Solver
-
-Building modern web applications, exploring AI, and turning ideas into useful products.
-
-<br />
-
-<a href="https://github.com/ikhwan-fauzi">
-  <img src="https://komarev.com/ghpvc/?username=ikhwan-fauzi&label=Profile%20Views&color=58a6ff&style=flat" />
-</a>
-
-</div>
-
----
-
-## 📊 GitHub Stats
-
-<div align="center">
-
-<img
-  height="170"
-  src="https://github-readme-stats.vercel.app/api?username=ikhwan-fauzi&show_icons=true&theme=transparent&hide_border=true&title_color=58a6ff&text_color=c9d1d9&icon_color=58a6ff"
-/>
-
-<img
-  height="170"
-  src="https://github-readme-streak-stats.herokuapp.com/?user=ikhwan-fauzi&theme=transparent&hide_border=true&ring=58a6ff&fire=58a6ff&currStreakLabel=58a6ff"
-/>
-
-</div>
-
----
-
-## 🎯 My Goal
-
-**Web Development × Startup x Founder**
-
----
-
-## 📫 Connect With Me
+<!-- Generated with GitSkins (https://gitskins.blessc.com) · Theme: pcb-solder-mask -->
 
 <p>
-
-📧 Email: **muhammadikhwanfauzi02@gmail.com**
-
-📸 Instagram: [@m_ikhwan_fauzie](https://instagram.com/m_ikhwan_fauzie)
-
-💻 GitHub: [@ikhwan-fauzi](https://github.com/ikhwan-fauzi)
-
+  <a href="https://github.com/ikhwan-fauzi">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg">
+      <img src="./assets/hero-light.svg" alt="ikhwan-fauzi — Solder Mask PCB" width="100%">
+    </picture>
+  </a>
 </p>
 
----
+<p>
+  <a href="https://github.com/ikhwan-fauzi"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-github-dark.svg"><img src="./assets/btn-github-light.svg" alt="@ikhwan-fauzi" height="30"></picture></a>
+  <a href="https://github.com/ikhwan-fauzi/Found"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-flagship-dark.svg"><img src="./assets/btn-flagship-light.svg" alt="Found ★ 0" height="30"></picture></a>
+  <a href="https://github.com/ikhwan-fauzi?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-repos-dark.svg"><img src="./assets/btn-repos-light.svg" alt="5 Repositories" height="30"></picture></a>
+</p>
 
-<div align="center">
+<p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/sec-work-dark.svg">
+    <img src="./assets/sec-work-light.svg" alt="Selected Repositories" width="100%">
+  </picture>
+</p>
 
-### ⚡ "Build. Learn. Improve. Repeat."
+<p>
+  <a href="https://github.com/ikhwan-fauzi/Found"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-found-dark.svg"><img src="./assets/card-found-light.svg" alt="Found" width="49%"></picture></a>&nbsp;<a href="https://github.com/ikhwan-fauzi/deepfake_gui"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-deepfake-gui-dark.svg"><img src="./assets/card-deepfake-gui-light.svg" alt="deepfake_gui" width="49%"></picture></a>
+</p>
 
-</div>
+<p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/sec-activity-dark.svg">
+    <img src="./assets/sec-activity-light.svg" alt="Contribution Activity" width="100%">
+  </picture>
+</p>
