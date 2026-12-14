@@ -44,11 +44,4 @@
   </picture>
 </p>
 
-<p align="right">
-  <a href="https://gitskins.blessc.com">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/gitskins-badge-dark.svg">
-      <img src="./assets/gitskins-badge-light.svg" alt="Styled with GitSkins" height="32">
-    </picture>
-  </a>
-</p>
+
