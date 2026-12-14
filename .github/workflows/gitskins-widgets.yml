@@ -1,49 +1,53 @@
 name: Update GitSkins Live Widgets
 
 on:
-  schedule:
-    - cron: "0 */6 * * *"
-  workflow_dispatch:
+    schedule:
+        - cron: "0 */6 * * *"
+    workflow_dispatch:
+    push:
+        paths:
+            - ".github/workflows/gitskins-widgets.yml"
+            - "scripts/generate_live_widgets.py"
 
 permissions:
-  contents: write
+    contents: write
 
 jobs:
-  update-live-widgets:
-    runs-on: ubuntu-latest
-    steps:
-      - name: Checkout profile repository
-        uses: actions/checkout@v4
+    update-live-widgets:
+        runs-on: ubuntu-latest
+        steps:
+            - name: Checkout profile repository
+              uses: actions/checkout@v4
 
-      - name: Set up Python
-        uses: actions/setup-python@v5
-        with:
-          python-version: "3.12"
+            - name: Set up Python
+              uses: actions/setup-python@v5
+              with:
+                  python-version: "3.12"
 
-      - name: Generate theme-matched live SVGs (zero pip deps)
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: |
-          if [ ! -f scripts/generate_live_widgets.py ]; then
-            mkdir -p scripts
-            curl -fsSL "https://raw.githubusercontent.com/Furina-he/gitskins/main/live-widgets/generate_live_widgets.py" -o scripts/generate_live_widgets.py
-          fi
-          python scripts/generate_live_widgets.py \
-            --username "${{ github.repository_owner }}" \
-            --theme "crt-terminal" \
-            --widgets "github-stats:2,coding-rhythm:2" \
-            --city "Shanghai" \
-            --unit "C" \
-            --tz-offset "8" \
-            --rss-url "" \
-            --out-dir "assets"
+            - name: Generate theme-matched live SVGs (zero pip deps)
+              env:
+                  GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+              run: |
+                  if [ ! -f scripts/generate_live_widgets.py ]; then
+                    mkdir -p scripts
+                    curl -fsSL "https://raw.githubusercontent.com/Furina-he/gitskins/main/live-widgets/generate_live_widgets.py" -o scripts/generate_live_widgets.py
+                  fi
+                  python scripts/generate_live_widgets.py \
+                    --username "${{ github.repository_owner }}" \
+                    --theme "crt-terminal" \
+                    --widgets "github-stats:2,coding-rhythm:2,contribution-snake:4" \
+                    --city "Shanghai" \
+                    --unit "C" \
+                    --tz-offset "8" \
+                    --rss-url "" \
+                    --out-dir "assets"
 
-      - name: Commit & push updated SVGs if changed
-        run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add assets/live-*.svg
-          if ! git diff --cached --quiet; then
-            git commit -m "chore(gitskins): refresh live profile widgets"
-            git push
-          fi
+            - name: Commit & push updated SVGs if changed
+              run: |
+                  git config user.name "github-actions[bot]"
+                  git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+                  git add assets/live-*.svg
+                  if ! git diff --cached --quiet; then
+                    git commit -m "chore(gitskins): refresh live profile widgets"
+                    git push
+                  fi

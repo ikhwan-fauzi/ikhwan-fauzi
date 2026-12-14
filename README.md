@@ -44,4 +44,9 @@
   </picture>
 </p>
 
-
+<p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/live-contribution-snake-dark.svg">
+    <img src="./assets/live-contribution-snake-light.svg" alt="Contribution Snake for @ikhwan-fauzi" width="100%">
+  </picture>
+</p>
