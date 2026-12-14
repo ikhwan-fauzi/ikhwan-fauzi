@@ -1,10 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="418" height="160" viewBox="0 0 418 160" role="img" aria-label="GitHub Stats for @Furina-he">
-  <title>GitHub Stats — @Furina-he</title>
-  <defs>
-    <pattern id="scan-lstats-crt-terminal-dark-c2-zip-under-hero-r0-0-d" width="4" height="4" patternUnits="userSpaceOnUse">
+<svg xmlns="http://www.w3.org/2000/svg" width="418" height="160" viewBox="0 0 418 160" role="img" aria-label="GitHub Stats for ikhwan-fauzi">
+  <title>GitHub Stats — @ikhwan-fauzi</title><defs>
+    <pattern id="scan-lstats-crt-terminal-dark-c2" width="4" height="4" patternUnits="userSpaceOnUse">
       <line x1="0" y1="0" x2="4" y2="0" stroke="#FFFFFF" stroke-opacity="0.045" stroke-width="1"/>
-    </pattern>
-  </defs>
+    </pattern></defs>
   
   <rect x="0.5" y="0.5" width="417" height="159" fill="#0A0F12" stroke="#22313D" stroke-width="1"/>
   <rect x="1" y="1" width="416" height="24" fill="#11181E"/>
@@ -13,31 +11,10 @@
   <circle cx="25" cy="13" r="3.2" fill="#38BDF8"/>
   <circle cx="36" cy="13" r="3.2" fill="#34D399"/>
   <text x="49" y="16.5" font-family='"JetBrains Mono", "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace' font-size="10" font-weight="700" fill="#E6F1F5">[github stats]</text>
-  <text x="404" y="16.5" text-anchor="end" font-family='"JetBrains Mono", "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace' font-size="9.5" fill="#647B8A">@Furina-he</text>
-  <rect x="1" y="26" width="416" height="133" fill="url(#scan-lstats-crt-terminal-dark-c2-zip-under-hero-r0-0-d)"/>
-  <rect x="16.0" y="41" width="90.5" height="46" fill="#0E151A" stroke="#19242D" stroke-width="1"/>
-  <rect x="24.0" y="50" width="5" height="5" fill="#34D399" shape-rendering="crispEdges"/>
-  <text x="33.0" y="55.5" font-family='"JetBrains Mono", "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace' font-size="8.2" font-weight="700" fill="#647B8A">STARS</text>
-  <text x="24.0" y="77" font-family='"JetBrains Mono", "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace' font-size="16.5" font-weight="800" fill="#E6F1F5">148</text>
-  <rect x="114.5" y="41" width="90.5" height="46" fill="#0E151A" stroke="#19242D" stroke-width="1"/>
-  <rect x="122.5" y="50" width="5" height="5" fill="#38BDF8" shape-rendering="crispEdges"/>
-  <text x="131.5" y="55.5" font-family='"JetBrains Mono", "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace' font-size="8.2" font-weight="700" fill="#647B8A">REPOS</text>
-  <text x="122.5" y="77" font-family='"JetBrains Mono", "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace' font-size="16.5" font-weight="800" fill="#E6F1F5">16</text>
-  <rect x="213.0" y="41" width="90.5" height="46" fill="#0E151A" stroke="#19242D" stroke-width="1"/>
-  <rect x="221.0" y="50" width="5" height="5" fill="#60A5FA" shape-rendering="crispEdges"/>
-  <text x="230.0" y="55.5" font-family='"JetBrains Mono", "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace' font-size="8.2" font-weight="700" fill="#647B8A">FOLLOWERS</text>
-  <text x="221.0" y="77" font-family='"JetBrains Mono", "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace' font-size="16.5" font-weight="800" fill="#E6F1F5">52</text>
-  <rect x="311.5" y="41" width="90.5" height="46" fill="#0E151A" stroke="#19242D" stroke-width="1"/>
-  <rect x="319.5" y="50" width="5" height="5" fill="#FBBF24" shape-rendering="crispEdges"/>
-  <text x="328.5" y="55.5" font-family='"JetBrains Mono", "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace' font-size="8.2" font-weight="700" fill="#647B8A">PULL REQS</text>
-  <text x="319.5" y="77" font-family='"JetBrains Mono", "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace' font-size="16.5" font-weight="800" fill="#E6F1F5">38</text>
+  <text x="404" y="16.5" text-anchor="end" font-family='"JetBrains Mono", "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace' font-size="9.5" fill="#647B8A">@ikhwan-fauzi</text>
+  <rect x="1" y="26" width="416" height="133" fill="url(#scan-lstats-crt-terminal-dark-c2)"/>
+  <rect x="16.0" y="41" width="90.5" height="46" fill="#0E151A" stroke="#19242D" stroke-width="1"/>  <rect x="24.0" y="50" width="5" height="5" fill="#34D399" shape-rendering="crispEdges"/>  <text x="33.0" y="55.5" font-family='"JetBrains Mono", "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace' font-size="8.5" font-weight="700" fill="#647B8A">STARS</text>  <text x="24.0" y="77" font-family='"JetBrains Mono", "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace' font-size="17" font-weight="800" fill="#E6F1F5">0</text>  <rect x="114.5" y="41" width="90.5" height="46" fill="#0E151A" stroke="#19242D" stroke-width="1"/>  <rect x="122.5" y="50" width="5" height="5" fill="#38BDF8" shape-rendering="crispEdges"/>  <text x="131.5" y="55.5" font-family='"JetBrains Mono", "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace' font-size="8.5" font-weight="700" fill="#647B8A">REPOS</text>  <text x="122.5" y="77" font-family='"JetBrains Mono", "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace' font-size="17" font-weight="800" fill="#E6F1F5">4</text>  <rect x="213.0" y="41" width="90.5" height="46" fill="#0E151A" stroke="#19242D" stroke-width="1"/>  <rect x="221.0" y="50" width="5" height="5" fill="#60A5FA" shape-rendering="crispEdges"/>  <text x="230.0" y="55.5" font-family='"JetBrains Mono", "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace' font-size="8.5" font-weight="700" fill="#647B8A">FOLLOWERS</text>  <text x="221.0" y="77" font-family='"JetBrains Mono", "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace' font-size="17" font-weight="800" fill="#E6F1F5">45</text>  <rect x="311.5" y="41" width="90.5" height="46" fill="#0E151A" stroke="#19242D" stroke-width="1"/>  <rect x="319.5" y="50" width="5" height="5" fill="#FBBF24" shape-rendering="crispEdges"/>  <text x="328.5" y="55.5" font-family='"JetBrains Mono", "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace' font-size="8.5" font-weight="700" fill="#647B8A">PULL REQS</text>  <text x="319.5" y="77" font-family='"JetBrains Mono", "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace' font-size="17" font-weight="800" fill="#E6F1F5">0</text>
   <rect x="16" y="103" width="386" height="8" fill="#19242D"/>
-  <rect x="16.0" y="103" width="162.1" height="8" fill="#34D399" shape-rendering="crispEdges"/>
-  <rect x="178.1" y="103" width="119.7" height="8" fill="#38BDF8" shape-rendering="crispEdges"/>
-  <rect x="297.8" y="103" width="73.3" height="8" fill="#60A5FA" shape-rendering="crispEdges"/>
-  <rect x="371.1" y="103" width="30.9" height="8" fill="#FBBF24" shape-rendering="crispEdges"/>
-  <rect x="16.0" y="121" width="6" height="6" fill="#34D399" shape-rendering="crispEdges"/><text x="26.0" y="127.5" font-family='"JetBrains Mono", "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace' font-size="9.5" fill="#A8BDC9">Rust 42%</text>
-  <rect x="80.4" y="121" width="6" height="6" fill="#38BDF8" shape-rendering="crispEdges"/><text x="90.4" y="127.5" font-family='"JetBrains Mono", "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace' font-size="9.5" fill="#A8BDC9">TypeScript 31%</text>
-  <rect x="179.5" y="121" width="6" height="6" fill="#60A5FA" shape-rendering="crispEdges"/><text x="189.5" y="127.5" font-family='"JetBrains Mono", "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace' font-size="9.5" fill="#A8BDC9">Python 19%</text>
-  <rect x="255.4" y="121" width="6" height="6" fill="#FBBF24" shape-rendering="crispEdges"/><text x="265.4" y="127.5" font-family='"JetBrains Mono", "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace' font-size="9.5" fill="#A8BDC9">Shell 8%</text>
+  <rect x="16.0" y="103" width="386.0" height="8" fill="#34D399" shape-rendering="crispEdges"/>
+  <rect x="16.0" y="121" width="6" height="6" fill="#34D399" shape-rendering="crispEdges"/>  <text x="26.0" y="127.5" font-family='"JetBrains Mono", "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace' font-size="9.5" fill="#A8BDC9">Python 100%</text>
 </svg>
