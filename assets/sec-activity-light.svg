@@ -1,7 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="846" height="36" viewBox="0 0 846 36" role="img" aria-label="CONTRIBUTION ACTIVITY">
-  <rect x="0.5" y="0.5" width="845" height="35" fill="#F5F5F2" stroke="#1C4F38" stroke-width="1.2"/>
-  <circle cx="16" cy="18" r="5" fill="#B87D14"/><circle cx="16" cy="18" r="2" fill="#F5F5F2"/>
-  <text x="30" y="22" font-family='"JetBrains Mono", "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace' font-size="11" font-weight="800" fill="#16211B">BUS 02 // CONTRIBUTION ACTIVITY</text>
-  <text x="816" y="22" text-anchor="end" font-family='"JetBrains Mono", "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace' font-size="9.5" fill="#B87D14">@ikhwan-fauzi</text>
-  <circle cx="830" cy="18" r="5" fill="#B87D14"/><circle cx="830" cy="18" r="2" fill="#F5F5F2"/>
+  <rect x="0.5" y="0.5" width="845" height="35" fill="#EAE5D8" stroke="#C5BFAF" stroke-width="1"/>
+  <text x="14" y="22" font-family='"JetBrains Mono", "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace' font-size="11.5" font-weight="700" fill="#0E7C5B">[02]</text>
+  <text x="74" y="22" font-family='"JetBrains Mono", "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace' font-size="11.5" font-weight="700" fill="#182026">CONTRIBUTION ACTIVITY</text>
+  <text x="832" y="22" text-anchor="end" font-family='"JetBrains Mono", "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace' font-size="10" fill="#6E7B85">@ikhwan-fauzi</text>
 </svg>

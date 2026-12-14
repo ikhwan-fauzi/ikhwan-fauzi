@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="216" height="32" viewBox="0 0 216 32" role="img" aria-label="Styled with GitSkins">
+  <title>Styled with GitSkins</title>
+  <rect x="0.5" y="0.5" width="215" height="31" fill="#F7F5EE" stroke="#C5BFAF" stroke-width="1"/>
+  <rect x="1" y="1" width="54" height="30" fill="#0E7C5B"/>
+  <text x="28" y="20" text-anchor="middle" font-family='"JetBrains Mono", "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace' font-size="9.5" font-weight="700" fill="#FFFFFF">SKIN</text>
+  <text x="66" y="20" font-family='"JetBrains Mono", "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace' font-size="10.5" font-weight="700" fill="#182026">GitSkins</text>
+  <text x="206" y="20" text-anchor="end" font-family='"JetBrains Mono", "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace' font-size="9.5" fill="#6E7B85">[SVG] ↗</text>
+</svg>

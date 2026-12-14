@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="846" height="160" viewBox="0 0 846 160" role="img" aria-label="GitSkins Bento Row (mini-tile + skill-dock)">
+  <title>GitSkins Bento Row</title>
+  <defs>
+<pattern id="scan-tile-crt-terminal-dark-c1-zip-under-hero-r1-d-0-tile-ekzk7" width="4" height="4" patternUnits="userSpaceOnUse">
+      <line x1="0" y1="0" x2="4" y2="0" stroke="#FFFFFF" stroke-opacity="0.045" stroke-width="1"/>
+    </pattern><clipPath id="tclip-tile-crt-terminal-dark-c1-zip-under-hero-r1-d-0-tile-ekzk7"><rect x="15" y="39" width="174" height="80"/></clipPath>
+<pattern id="scan-skills-crt-terminal-dark-c3-zip-under-hero-r1-d-1-skills-6v7vl" width="4" height="4" patternUnits="userSpaceOnUse">
+      <line x1="0" y1="0" x2="4" y2="0" stroke="#FFFFFF" stroke-opacity="0.045" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <style>
+@keyframes ts_tile-crt-terminal-dark-c1-zip-under-hero-r1-d-0-tile-ekzk7 { 0% { transform: translateY(4px); opacity: 0; } 45% { opacity: 0.95; } 100% { transform: translateY(-8px); opacity: 0; } }
+    .ts1-tile-crt-terminal-dark-c1-zip-under-hero-r1-d-0-tile-ekzk7 { animation: ts_tile-crt-terminal-dark-c1-zip-under-hero-r1-d-0-tile-ekzk7 2.4s ease-out infinite; }
+    .ts2-tile-crt-terminal-dark-c1-zip-under-hero-r1-d-0-tile-ekzk7 { animation: ts_tile-crt-terminal-dark-c1-zip-under-hero-r1-d-0-tile-ekzk7 2.4s ease-out 0.8s infinite; }
+    .ts3-tile-crt-terminal-dark-c1-zip-under-hero-r1-d-0-tile-ekzk7 { animation: ts_tile-crt-terminal-dark-c1-zip-under-hero-r1-d-0-tile-ekzk7 2.4s ease-out 1.6s infinite; }
+    @media (prefers-reduced-motion: reduce) {
+      .ts1-tile-crt-terminal-dark-c1-zip-under-hero-r1-d-0-tile-ekzk7, .ts2-tile-crt-terminal-dark-c1-zip-under-hero-r1-d-0-tile-ekzk7, .ts3-tile-crt-terminal-dark-c1-zip-under-hero-r1-d-0-tile-ekzk7, .tsun-tile-crt-terminal-dark-c1-zip-under-hero-r1-d-0-tile-ekzk7, .tsnd-tile-crt-terminal-dark-c1-zip-under-hero-r1-d-0-tile-ekzk7, [class^="tflk-tile-crt-terminal-dark-c1-zip-under-hero-r1-d-0-tile-ekzk7"], [class^="tdrp-tile-crt-terminal-dark-c1-zip-under-hero-r1-d-0-tile-ekzk7"], [class^="tbar-tile-crt-terminal-dark-c1-zip-under-hero-r1-d-0-tile-ekzk7"] { animation: none !important; }
+    }
+  </style>
+  <g transform="translate(0, 0)">
+<rect x="0.5" y="0.5" width="203" height="159" fill="#0A0F12" stroke="#22313D" stroke-width="1"/>
+  <rect x="1" y="1" width="202" height="24" fill="#11181E"/>
+  <line x1="1" y1="25.5" x2="203" y2="25.5" stroke="#22313D" stroke-width="1"/>
+  <circle cx="14" cy="13" r="3.2" fill="#FBBF24"/>
+  <circle cx="25" cy="13" r="3.2" fill="#38BDF8"/>
+  <circle cx="36" cy="13" r="3.2" fill="#34D399"/>
+  <text x="49" y="16.5" font-family='"JetBrains Mono", "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace' font-size="10" font-weight="700" fill="#E6F1F5">[brew]</text>
+  <text x="190" y="16.5" text-anchor="end" font-family='"JetBrains Mono", "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace' font-size="9.5" fill="#647B8A">HOT</text>
+  <rect x="1" y="26" width="202" height="133" fill="url(#scan-tile-crt-terminal-dark-c1-zip-under-hero-r1-d-0-tile-ekzk7)"/>
+  
+  <rect x="14" y="38" width="176" height="82" fill="#0E151A" stroke="#19242D" stroke-width="1"/>
+  <g clip-path="url(#tclip-tile-crt-terminal-dark-c1-zip-under-hero-r1-d-0-tile-ekzk7)">
+    <g fill="#34D399" shape-rendering="crispEdges">
+      <rect class="ts1-tile-crt-terminal-dark-c1-zip-under-hero-r1-d-0-tile-ekzk7" x="88" y="51" width="3" height="9"/>
+      <rect class="ts2-tile-crt-terminal-dark-c1-zip-under-hero-r1-d-0-tile-ekzk7" x="100" y="48" width="3" height="11"/>
+      <rect class="ts3-tile-crt-terminal-dark-c1-zip-under-hero-r1-d-0-tile-ekzk7" x="112" y="51" width="3" height="9"/>
+    </g>
+    <g shape-rendering="crispEdges"><path fill="#E6F1F5" d="M79.5 64.5h36v4.5h-36zM79.5 69h4.5v4.5h-4.5zM111 69h4.5v4.5h-4.5zM79.5 73.5h4.5v4.5h-4.5zM111 73.5h13.5v4.5h-13.5zM79.5 78h4.5v4.5h-4.5zM111 78h4.5v4.5h-4.5zM120 78h4.5v4.5h-4.5zM79.5 82.5h4.5v4.5h-4.5zM111 82.5h4.5v4.5h-4.5zM120 82.5h4.5v4.5h-4.5zM79.5 87h4.5v4.5h-4.5zM111 87h13.5v4.5h-13.5zM79.5 91.5h4.5v4.5h-4.5zM111 91.5h4.5v4.5h-4.5zM84 96h27v4.5h-27z"/><path fill="#FBBF24" d="M84 69h27v4.5h-27z"/><path fill="#0A0F12" d="M84 73.5h27v4.5h-27zM84 78h9v4.5h-9zM102 78h9v4.5h-9zM84 82.5h9v4.5h-9zM102 82.5h9v4.5h-9zM84 87h27v4.5h-27zM84 91.5h27v4.5h-27z"/><path fill="#34D399" d="M93 78h9v4.5h-9zM93 82.5h9v4.5h-9z"/></g>
+    <line x1="60" y1="114" x2="144" y2="114" stroke="#22313D" stroke-width="1.3"/>
+  </g>
+  <text x="102" y="137" text-anchor="middle" font-family='"JetBrains Mono", "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace' font-size="13" font-weight="700" fill="#E6F1F5">Brewing</text>
+  <text x="102" y="150" text-anchor="middle" font-family='"JetBrains Mono", "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace' font-size="8.8" letter-spacing="0.4" fill="#647B8A">DAILY STACK</text>
+  </g>
+  <g transform="translate(214, 0)">
+<rect x="0.5" y="0.5" width="631" height="159" fill="#0A0F12" stroke="#22313D" stroke-width="1"/>
+  <rect x="1" y="1" width="630" height="24" fill="#11181E"/>
+  <line x1="1" y1="25.5" x2="631" y2="25.5" stroke="#22313D" stroke-width="1"/>
+  <circle cx="14" cy="13" r="3.2" fill="#FBBF24"/>
+  <circle cx="25" cy="13" r="3.2" fill="#38BDF8"/>
+  <circle cx="36" cy="13" r="3.2" fill="#34D399"/>
+  <text x="49" y="16.5" font-family='"JetBrains Mono", "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace' font-size="10" font-weight="700" fill="#E6F1F5">[skill dock]</text>
+  <text x="618" y="16.5" text-anchor="end" font-family='"JetBrains Mono", "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace' font-size="9.5" fill="#647B8A">09 MODULES</text>
+  <rect x="1" y="26" width="630" height="133" fill="url(#scan-skills-crt-terminal-dark-c3-zip-under-hero-r1-d-1-skills-6v7vl)"/>
+  <text x="16" y="53" font-family='"JetBrains Mono", "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace' font-size="15.5" font-weight="700" fill="#E6F1F5">Core Stack &amp; Toolchain</text>
+  <text x="616" y="53" text-anchor="end" font-family='"JetBrains Mono", "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace' font-size="9.5" letter-spacing="0.8" fill="#647B8A">PRODUCTION</text>
+  <g>
+    <rect x="16" y="68" width="56" height="25" fill="#0E151A" stroke="#22313D" stroke-width="1"/>
+    <text x="24" y="84" font-family='"JetBrains Mono", "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace' font-size="10.5" font-weight="700" fill="#34D399">$</text>
+    <text x="34" y="84" font-family='"JetBrains Mono", "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace' font-size="10.5" fill="#E6F1F5">Rust</text>
+  </g>
+  <g>
+    <rect x="79" y="68" width="89" height="25" fill="#0E151A" stroke="#22313D" stroke-width="1"/>
+    <text x="87" y="84" font-family='"JetBrains Mono", "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace' font-size="10.5" font-weight="700" fill="#38BDF8">$</text>
+    <text x="97" y="84" font-family='"JetBrains Mono", "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace' font-size="10.5" fill="#E6F1F5">TypeScript</text>
+  </g>
+  <g>
+    <rect x="175" y="68" width="62" height="25" fill="#0E151A" stroke="#22313D" stroke-width="1"/>
+    <text x="183" y="84" font-family='"JetBrains Mono", "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace' font-size="10.5" font-weight="700" fill="#60A5FA">$</text>
+    <text x="193" y="84" font-family='"JetBrains Mono", "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace' font-size="10.5" fill="#E6F1F5">Python</text>
+  </g>
+  <g>
+    <rect x="244" y="68" width="56" height="25" fill="#0E151A" stroke="#22313D" stroke-width="1"/>
+    <text x="252" y="84" font-family='"JetBrains Mono", "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace' font-size="10.5" font-weight="700" fill="#FBBF24">$</text>
+    <text x="262" y="84" font-family='"JetBrains Mono", "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace' font-size="10.5" fill="#E6F1F5">React</text>
+  </g>
+  <g>
+    <rect x="307" y="68" width="56" height="25" fill="#0E151A" stroke="#22313D" stroke-width="1"/>
+    <text x="315" y="84" font-family='"JetBrains Mono", "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace' font-size="10.5" font-weight="700" fill="#34D399">$</text>
+    <text x="325" y="84" font-family='"JetBrains Mono", "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace' font-size="10.5" fill="#E6F1F5">Tauri</text>
+  </g>
+  <g>
+    <rect x="370" y="68" width="62" height="25" fill="#0E151A" stroke="#22313D" stroke-width="1"/>
+    <text x="378" y="84" font-family='"JetBrains Mono", "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace' font-size="10.5" font-weight="700" fill="#38BDF8">$</text>
+    <text x="388" y="84" font-family='"JetBrains Mono", "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace' font-size="10.5" fill="#E6F1F5">Docker</text>
+  </g>
+  <g>
+    <rect x="439" y="68" width="56" height="25" fill="#0E151A" stroke="#22313D" stroke-width="1"/>
+    <text x="447" y="84" font-family='"JetBrains Mono", "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace' font-size="10.5" font-weight="700" fill="#60A5FA">$</text>
+    <text x="457" y="84" font-family='"JetBrains Mono", "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace' font-size="10.5" fill="#E6F1F5">Linux</text>
+  </g>
+  <g>
+    <rect x="502" y="68" width="89" height="25" fill="#0E151A" stroke="#22313D" stroke-width="1"/>
+    <text x="510" y="84" font-family='"JetBrains Mono", "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace' font-size="10.5" font-weight="700" fill="#FBBF24">$</text>
+    <text x="520" y="84" font-family='"JetBrains Mono", "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace' font-size="10.5" fill="#E6F1F5">Cloudflare</text>
+  </g>
+  <g>
+    <rect x="16" y="100" width="62" height="25" fill="#0E151A" stroke="#22313D" stroke-width="1"/>
+    <text x="24" y="116" font-family='"JetBrains Mono", "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace' font-size="10.5" font-weight="700" fill="#34D399">$</text>
+    <text x="34" y="116" font-family='"JetBrains Mono", "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace' font-size="10.5" fill="#E6F1F5">SQLite</text>
+  </g>
+  </g>
+</svg>

@@ -1,7 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="846" height="36" viewBox="0 0 846 36" role="img" aria-label="SELECTED REPOSITORIES">
-  <rect x="0.5" y="0.5" width="845" height="35" fill="#0B1F17" stroke="#E5B84B" stroke-width="1.2"/>
-  <circle cx="16" cy="18" r="5" fill="#E5B84B"/><circle cx="16" cy="18" r="2" fill="#0B1F17"/>
-  <text x="30" y="22" font-family='"JetBrains Mono", "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace' font-size="11" font-weight="800" fill="#F2F7F4">BUS 01 // SELECTED REPOSITORIES</text>
-  <text x="816" y="22" text-anchor="end" font-family='"JetBrains Mono", "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace' font-size="9.5" fill="#E5B84B">02 VERIFIED REPOS</text>
-  <circle cx="830" cy="18" r="5" fill="#E5B84B"/><circle cx="830" cy="18" r="2" fill="#0B1F17"/>
+  <rect x="0.5" y="0.5" width="845" height="35" fill="#11181E" stroke="#22313D" stroke-width="1"/>
+  <text x="14" y="22" font-family='"JetBrains Mono", "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace' font-size="11.5" font-weight="700" fill="#34D399">[01]</text>
+  <text x="74" y="22" font-family='"JetBrains Mono", "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace' font-size="11.5" font-weight="700" fill="#E6F1F5">SELECTED REPOSITORIES</text>
+  <text x="832" y="22" text-anchor="end" font-family='"JetBrains Mono", "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace' font-size="10" fill="#647B8A">02 VERIFIED REPOS</text>
 </svg>

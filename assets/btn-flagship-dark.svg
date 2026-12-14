@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="108" height="30" viewBox="0 0 108 30" role="img" aria-label="Found ★ 0">
-  <rect x="0.5" y="0.5" width="107" height="29" fill="#102B20" stroke="#E5B84B" stroke-width="1"/>
-  <rect x="10" y="12" width="5" height="5" fill="#E5B84B" shape-rendering="crispEdges"/>
-  <text x="21" y="19" font-family='"JetBrains Mono", "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace' font-size="11" font-weight="700" fill="#F2F7F4">Found ★ 0</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="220" height="30" viewBox="0 0 220 30" role="img" aria-label="gemini-watermark-remover ★ 0">
+  <rect x="0.5" y="0.5" width="219" height="29" fill="#0E151A" stroke="#22313D" stroke-width="1"/>
+  <rect x="10" y="12" width="5" height="5" fill="#34D399" shape-rendering="crispEdges"/>
+  <text x="21" y="19" font-family='"JetBrains Mono", "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace' font-size="11" font-weight="700" fill="#E6F1F5">gemini-watermark-remover ★ 0</text>
 </svg>

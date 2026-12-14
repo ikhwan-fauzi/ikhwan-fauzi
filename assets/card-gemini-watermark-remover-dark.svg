@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="417" height="194" viewBox="0 0 417 194" role="img" aria-label="gemini-watermark-remover">
+  <rect x="0.5" y="0.5" width="416" height="193" fill="#0E151A" stroke="#22313D" stroke-width="1"/>
+  <rect x="1" y="1" width="415" height="26" fill="#11181E"/>
+  <line x1="1" y1="27.5" x2="416" y2="27.5" stroke="#22313D" stroke-width="1"/>
+  <circle cx="14" cy="14" r="3" fill="#34D399"/>
+  <text x="24" y="17.5" font-family='"JetBrains Mono", "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace' font-size="10.5" font-weight="700" fill="#E6F1F5">[1] gemini-watermark-remover</text>
+  <text x="403" y="17.5" text-anchor="end" font-family='"JetBrains Mono", "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace' font-size="9.5" fill="#647B8A">Code</text>
+  <text x="16" y="54" font-family='"JetBrains Mono", "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace' font-size="10.5" fill="#34D399">&gt; pilio.ai/gemini-watermark-remover</text>
+  <text x="16" y="82" font-family='"JetBrains Mono", "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace' font-size="11.5" fill="#A8BDC9">A high-performance, 100% client-side tool for</text>
+  <text x="16" y="102" font-family='"JetBrains Mono", "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace' font-size="11.5" fill="#A8BDC9">removing Gemini AI image &amp; video watermarks. Built w…</text>
+  <line x1="14" y1="146" x2="403" y2="146" stroke="#19242D" stroke-width="1"/>
+  <text x="16" y="170" font-family='"JetBrains Mono", "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace' font-size="10" fill="#647B8A">Code · ★ 0 · Forks 0 · MIT</text>
+</svg>
