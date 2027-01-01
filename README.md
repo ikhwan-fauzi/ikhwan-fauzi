@@ -10,11 +10,7 @@
   </a>
 </p>
 
-<p>
-  <a href="https://github.com/ikhwan-fauzi"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-github-dark.svg"><img src="./assets/btn-github-light.svg" alt="@ikhwan-fauzi" height="30"></picture></a>
-  <a href="https://github.com/ikhwan-fauzi/gemini-watermark-remover"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-flagship-dark.svg"><img src="./assets/btn-flagship-light.svg" alt="gemini-watermark-remover ★ 0" height="30"></picture></a>
-  <a href="https://github.com/ikhwan-fauzi?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-repos-dark.svg"><img src="./assets/btn-repos-light.svg" alt="4 Repositories" height="30"></picture></a>
-</p>
+
 
 <p>
   <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/live-github-stats-dark.svg"><img src="./assets/live-github-stats-light.svg" alt="GitSkins Live Widget (github-stats)" width="49%"></picture>&nbsp;<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/live-coding-rhythm-dark.svg"><img src="./assets/live-coding-rhythm-light.svg" alt="GitSkins Live Widget (coding-rhythm)" width="49%"></picture>
